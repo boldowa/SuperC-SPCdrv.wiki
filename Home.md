@@ -1,1 +1,5 @@
-Welcome to the SuperC-SPCdrv wiki!
+# SuperC Wiki
+SuperCは、任天堂より発売されていた、スーパーファミコンの音源チップ「SPC700」向けの
+ドライバです。
+
+
