@@ -90,7 +90,7 @@ SuperC独自の文法もありますが、そこまでクセのある文法で�
 
 では、ここでは一例として、簡単なmmlの一例を示します。
 
-[hello.zip(mml + brr / 1KB)](https://raw.github.com/wiki/boldowa/SuperC-SPCdrv/mml/img/hello.zip)
+[hello.zip(mml + brr / 1KB)](https://raw.github.com/wiki/boldowa/SuperC-SPCdrv/img/hello.zip)
 
 また、このmmlで使用されているコマンドを以下に示します。
 
