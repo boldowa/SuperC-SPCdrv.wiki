@@ -43,6 +43,6 @@ SuperCとは特に関わりのないデータなので、記述しません。
 
 ## 出典
 
-- PSF (Playstation Sound Format) specification v1.4 : http://src.gnu-darwin.org/ports/audio/xmms-sexypsf/work/sexypsf-0.4.8/Docs/psf\_format.txt
+- PSF (Playstation Sound Format) specification v1.4 : http://src.gnu-darwin.org/ports/audio/xmms-sexypsf/work/sexypsf-0.4.8/Docs/psf_format.txt
 - SNSF Specifications version 0.03 : http://snsf.caitsith2.net/snsf%20spec.txt
 
