@@ -21,11 +21,13 @@ SuperCで使用できるコマンドの一覧を以下に示します。
 	- [\#tone](#def_tone)
 	- [\#drum](#def_drum)
 	- [\#macro](#def_macro)
-	- [\#title ***(reserved)***](#spc_title)
-	- [\#game ***(reserved)***](#spc_game)
-	- [\#composer ***(reserved)***](#spc_composer)
-	- [\#dumper ***(reserved)***](#spc_dumper)
-	- [\#comment ***(reserved)***](#spc_comment)
+	- [\#reversestereo](#reversestereo)
+	- [\#title](#spc_title)
+	- [\#game](#spc_game)
+	- [\#composer](#spc_composer)
+	- [\#dumper](#spc_dumper)
+	- [\#comment](#spc_comment)
+	- [\#length](#spc_length)
 - [%r](#surround)
 - [%t](#internal_tune)
 - [%T](#absolute_tune)
@@ -254,25 +256,48 @@ SuperCは、SPCの空きチャンネルに対して、トラック１から順�
 
 置換マクロを定義します。
 
-### \#title ***(reserved)*** {#spc_title}
+### \#reversestereo {#reversestereo}
 
-未実装、予約済(使用しないでください)
+pコマンドで指定する左右の位置を逆転させます。
 
-### \#game ***(reserved)*** {#spc_game}
+このコマンドを使用すると、パンポットの指定が`(左)63 62 ... 33 (中央) 32 ... 1 0(右)`になります。
 
-未実装、予約済(使用しないでください)
+### \#title {#spc_title}
 
-### \#composer ***(reserved)*** {#spc_composer}
+曲名を設定します。`#title "foo song"` のように、**"**で囲んで指定してください。
 
-未実装、予約済(使用しないでください)
+### \#game {#spc_game}
 
-### \#dumper ***(reserved)*** {#spc_dumper}
+ゲーム名を設定します。`#game "foo fantasy"` のように、**"**で囲んで指定してください。
 
-未実装、予約済(使用しないでください)
+### \#composer {#spc_composer}
 
-### \#comment ***(reserved)*** {#spc_comment}
+作曲者を設定します。`#composer "foo tarou"` のように、**"**で囲んで指定してください。
 
-未実装、予約済(使用しないでください)
+### \#dumper {#spc_dumper}
+
+SPC作成者を設定します。`#dumper "foo hur"` のように、**"**で囲んで指定してください。
+
+### \#comment {#spc_comment}
+
+コメントを設定します。`#comment "foo foo..."` のように、**"**で囲んで指定してください。
+
+### \#length {#spc_length}
+
+曲の長さ、およびフェードアウト時間を設定します。  
+以下のように設定します。
+
+	#length 2:30,12000	//再生時間: 2:30 / フェードアウト: 12000ms(12秒)
+	
+	#length 110,10000	//再生時間: 1:40 / フェードアウト: 10000ms(10秒)
+	
+	#length 2:10		//再生時間: 2:10 / フェードアウト: 10000ms(10秒、デフォルト値)
+	
+	#length 50		//再生時間: 0:50 / フェードアウト: 10000ms(10秒、デフォルト値)
+	
+	#length 0:06,0		//再生時間: 0:06 / フェードアウト: 0ms(なし)
+
+なお、省略した場合は、デフォルトで再生時間5分、フェードアウト10秒となります。
 
 ## %r {#surround}
 
