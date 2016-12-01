@@ -41,6 +41,16 @@ SuperCとは特に関わりのないデータなので、記述しません。
 |4 bytes|データサイズ|ROMデータのサイズ|
 |n bytes|ROMデータ|ROMデータそのものを格納します|
 
+## SNSFファイルの再生
+
+Caitsith2氏のHPにて、SNES9Xを改造したSNSF Playerが配布されていますが、こちらは動作が不安定です。  
+再生には、snsf9xプラグインを使用するのがおすすめです。
+
+[foobar2000 wikiのアップローダー](http://foobar2000.xrea.jp/up/)にて、**snsf9x**の名前でプラグインが配布されていますので、こちらを使うと良いでしょう。
+
+配布場所こそfoobar2000関連の場所ですが、こちらのプラグインはfoobar2000の他、Winamp、KbMediaPlayerにも対応しています。
+
+
 ## 出典
 
 - PSF (Playstation Sound Format) specification v1.4 : http://src.gnu-darwin.org/ports/audio/xmms-sexypsf/work/sexypsf-0.4.8/Docs/psf_format.txt
