@@ -11,7 +11,7 @@ SuperCを用いたSPCファイルの作成手順を示します。
 SuperCは、デフォルトの状態ではPCM波形は1種類しか持ち合わせていません。  
 その為、曲で使用するPCM音源をBRRデータとして作成しましょう。
 
-BRRデータの作成に関しては、(こちらのSNESBRR)[https://github.com/boldowa/snesbrr/releases]の使用を推奨します。  
+BRRデータの作成に関しては、[こちらのSNESBRR](https://github.com/boldowa/snesbrr/releases)の使用を推奨します。  
 **-h**オプションを付与してBRRエンコードすることで、mmlcで読み込み可能なBRRファイルが生成できます。
 
 他にもBRRファイルの作成の手段はありますが、現状ではこれが最も単純なBRR作成方法だと思います。  
